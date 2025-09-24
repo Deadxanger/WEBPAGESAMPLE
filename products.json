@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Classy Dashboard Figurines",
+    "price": 284,
+    "image": "/images/dashboard-figurine.jpg",
+    "category": "Home Decor",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  },
+  {
+    "id": 2,
+    "name": "Elite Puja Articles",
+    "price": 149,
+    "image": "/images/elite-puja.jpg",
+    "category": "Religious",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Delivery ₹662"
+  },
+  {
+    "id": 3,
+    "name": "Check out this trending collection",
+    "price": 448,
+    "image": "/images/trending-collection.jpg",
+    "category": "Religious",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  },
+  {
+    "id": 4,
+    "name": "Graceful Puja Articles",
+    "price": 209,
+    "image": "/images/graceful-puja.jpg",
+    "category": "Religious",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Delivery ₹471"
+  },
+  {
+    "id": 5,
+    "name": "Check out this trending collection (Fan)",
+    "price": 258,
+    "image": "/images/trending-fan.jpg",
+    "category": "Home Decor",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  },
+  {
+    "id": 6,
+    "name": "Graceful Hose Nozzles",
+    "price": 201,
+    "image": "/images/hose-nozzles.jpg",
+    "category": "Garden",
+    "rating": 3.7,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  },
+  {
+    "id": 7,
+    "name": "Check out this trending collection (Decorative)",
+    "price": 230,
+    "image": "/images/trending-decorative.jpg",
+    "category": "Home Decor",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  },
+  {
+    "id": 8,
+    "name": "PU Leather Jewellery Organizer",
+    "price": 304,
+    "image": "/images/jewellery-organizer.jpg",
+    "category": "Accessories",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  },
+  {
+    "id": 9,
+    "name": "Classic Mosquito Killer Machine",
+    "price": 262,
+    "image": "/images/mosquito-killer.jpg",
+    "category": "Electronics",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  },
+  {
+    "id": 10,
+    "name": "Other Kids Accessories",
+    "price": 243,
+    "image": "/images/kids-accessories.jpg",
+    "category": "Kids",
+    "rating": 3.4,
+    "inStock": true,
+    "delivery": "Free Delivery"
+  }
+]
